@@ -1,0 +1,42 @@
+# Detached solar-array panel
+# Protecting the moral and material interests of the author (UDHR Article 27(2) / ICESCR Article 15(1)(c)).
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix made: <urn:qualia:made:> .
+@prefix q42:  <urn:qualia:ontology:> .
+@prefix ocs:  <https://webizen.au/ontology/ocs#> .
+@prefix design: <urn:qualia:design:orbital-panel-debris:> .
+@prefix part: <urn:qualia:design:orbital-panel-debris:part:> .
+
+design:rev1 a made:Artefact , made:Spacecraft , dcat:Dataset ;
+    rdfs:label "Detached solar-array panel"@en ;
+    dct:title "Detached solar-array panel"@en ;
+    dct:identifier <urn:qualia:design:orbital-panel-debris:rev1> , <did:q42:design:orbital_panel_debris> ;
+    odrl:hasPolicy "PermissiveCommons" ;
+    q42:inalienableMoralRights "true"^^xsd:boolean ;
+    q42:embodimentFormat "holographic-10d-v2" ;
+    q42:fiction "true"^^xsd:boolean ;
+    made:lengthM "4.300"^^xsd:decimal ;
+    made:widthM "1.560"^^xsd:decimal ;
+    made:heightM "0.120"^^xsd:decimal ;
+    ocs:homeFrame <did:q42:cosmos:earth> ;
+    ocs:homeUsri "urn:omni:v1:physical:observable:standard:earth:wgs84" ;
+    ocs:scaleRegime "PlanetaryWgs84" ;
+    made:hasComponent part:panel, part:tear .
+part:panel a made:SolarArray , made:Component ;
+    rdfs:label "Detached panel"@en ;
+    made:jointKind "fixed" .
+
+part:tear a made:DebrisScar , made:Component ;
+    rdfs:label "Torn corner"@en ;
+    made:jointKind "fixed" .
+
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+<https://qualia.poiesis.org/entities/orbital-panel-debris> poiesis:canonicalMadeWorldTwin true ;
+    <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
+    <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
